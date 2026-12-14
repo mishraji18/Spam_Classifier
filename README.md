@@ -21,7 +21,7 @@ pip install -r requirements.txt        # or: pip install -r requirements.txt --b
 python app.py
 ```
 
-Serves at `http://localhost:5000`. On startup it trains the same pipeline as
+Serves at `http://localhost:5000`. On startup it trains the same pipeline as 
 `spam_classifier.py` (TF-IDF → MultinomialNB) on the built-in 20-message
 sample dataset.
 
