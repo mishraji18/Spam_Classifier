@@ -13,7 +13,7 @@ spam-classifier-app/
     └── index.html         # static UI — no build step, just open in a browser
 ```
 
-## Run the backend
+## Run the backend 
 
 ```bash
 cd backend
